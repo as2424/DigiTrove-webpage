@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="assets/script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+    <title>DigiTrove</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo"><img src="assets/images/DigiTrove.png" alt="">
+            </div>
+
+            <ul class="navbar-middle">
+                <li>Shop</li>
+                <li>About</li>
+                <li>Categories</li>
+                <li>FAQ`s</li>
+                <li>Blogs</li>
+            </ul>
+            <ul class="navbar-right">
+                <li><button><img src="assets/images/191440307fd56987e70b768b1bbed2d6279c4132.png" alt=""></button></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign up</a></li>
+
+                <a href="#" class="btn-contact-us">Contact us</a>
+            </ul>
+        </nav>
+
+
+    </header>
+
+    <main>
+        <section class="container">
+            <img src="assets/images/Ellipse 3.png" alt="" style="width: 100px; height: 100px;" class="img-frames1">
+            <img src="assets/images/Polygon 1.png" alt="" style="width: 140px; height: 140px;" class="img-frames2">
+            <img src="assets/images/Ellipse 1.png" alt="" style="width: 100px; height: 100px;" class="img-frames3">
+            <img src="assets/images/Rectangle 3.png" alt="" style="width: 130px; height: 130px;" class="img-frames4">
+            <img src="assets/images/Polygon 1.png" alt="" style="width: 140px; height: 140px;" class="img-frames5">
+
+            <h1>Empower Your Digital Journey</h1>
+            <p>Instantly Download Templates, Tools, Courses & More.</p>
+            <div class="btn-banner"><a href="#">Browse Templates</a>
+            </div>
+
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="assets/images/image (2).png" alt=""></div>
+                    <div class="swiper-slide"><img src="assets/images/image 1.png" alt=""></div>
+                    <div class="swiper-slide"><img src="assets/images/image (6).png" alt=""></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+
+            <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+            <!-- Initialize Swiper -->
+            <script>
+                var swiper = new Swiper(".mySwiper", {
+                    slidesPerView: 3,
+                    spaceBetween: 30,
+                    freeMode: true,
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true,
+                    },
+                });
+            </script>
+
+
+            <section class="landing-bottom container">
+                <p>Futurix seamlessly manages EU and UK VAT for all your digital product sales.</p>
+            </section>
+
+
+
+            <section class="Category-container container">
+                <h1>Shop by Category</h1>
+                <p>Browse through our carefully curated categories, designed to offer the best <br> products and
+                    solutions
+                    tailored to your needs.</p>
+            </section>
+
+
+
+
+            <section class="Category-slider-container container">
+                <div class="controls">
+                    <!-- <a href="assets/images/image (19).png"></a>
+                    <button onclick="goToSlide(1)">Show Second Image</button>
+                    <button onclick="goToSlide(2)">Show Third Image</button>
+                </div> -->
+
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="assets/images/image (19).png" alt=""></div>
+                        <div class="swiper-slide"><img src="assets/images/image (19).png" alt=""></div>
+                        <div class="swiper-slide"><img src="assets/images/image (19).png" alt=""></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </section>
+            <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+            <script>
+                // init swiper
+                var swiper = new Swiper(".mySwiper", {
+                    effect: "coverflow",
+                    centeredSlides: true,
+                    slidesPerView: "auto",
+                    spaceBetween: 30,
+                    coverflowEffect: {
+                        rotate: 0,
+                        stretch: 0,
+                        depth: 200,
+                        modifier: 1,
+                        slideShadows: false,
+                    },
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true,
+                    },
+                });
+
+                // function to go to slide
+                function goToSlide(index) {
+                    swiper.slideTo(index); // index starts from 0
+                }
+            </script>
+
+
+            <section class="Category-container">
+                <h1>Featured Collections</h1>
+                <p>Curated product rows or carousels for each main category:</p>
+            </section>
+
+        </section>
+
+
+
+
+        <div class="image-container">
+            <div class="image-container-all">
+                <div class="box-left"><img src="assets/images/image (18).png" alt="" width="781px" height="781px"></div>
+                <div class="box-right">
+                    <div class="box1"><img src="assets/images/image (14).png" alt=""></div>
+                    <div class="box1"><img src="assets/images/image (15).png" alt=""></div>
+                    <div class="box1"><img src="assets/images/image (16).png" alt=""></div>
+                    <div class="box1"><img src="assets/images/image (18).png" alt=""></div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="best-choices-container">
+            <div class="best-choices-box">
+                <div class="best-choices-box-left">
+                    <h2>Why We’re Your Best <br> Choice Today</h2>
+                    <p>At DigiTrove, we offer a unique blend of <br>convenience, innovation, and cultural authenticity.
+                        <br>Here’s why we stand out:
+                    </p>
+                    <a href="#">Contact us</a>
+                </div>
+                <div class="best-choices-box-right">
+                    <div class="best-box1-right">
+                        <img src="assets/images/cloud icon.png" alt="">
+                        <h4>Instant Digital Downloads</h4>
+                        <p>Access high-quality digital products <br> instantly, from design templates to <br> business
+                            resources. </p>
+                    </div>
+                    <div class="best-box2-right">
+                        <img src="assets/images/Vector (1).png" alt="">
+                        <h4>Designed for br Entrepreneurs & Creatives</h4>
+                        <p>Our store caters to business owners, <br> designers, and content creators. </p>
+                    </div>
+                    <div class="best-box2-right">
+                        <img src="assets/images/Vector (2).png" alt="">
+                        <h4>AI-Powered Store & Support</h4>
+                        <p>Enjoy a seamless shopping experience <br> with AI-driven recommendations and <br> instant
+                            customer. </p>
+                    </div>
+                    <div class="best-box1-right">
+                        <img src="assets/images/Vector (3).png" alt="">
+                        <h4>Culturally Rich Arabic & <br> Gulf Content</h4>
+                        <p>Explore a diverse collection of digital <br> products inspired Arabic and Gulf region. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <section class="join-community container">
+            <div class="community">
+                <h1>Trusted by over 130,000 creators</h1>
+                <p>We help creators grow their business and turn their passion into profit.</p>
+                <div class="community-accounts">
+                    <div class="acount1">
+                        <img src="assets/images/“.png" alt="">
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Futurix is fantastic. The
+                            interface is simple, <br> the integration easy and the customer service has <br> been top
+                            notch.
+                            I'm really glad I chose Payhip and <br>
+                            will continue to do so in the future.</p>
+                        <div class="img-acoount1">
+                            <img src="assets/images/image (22).png" alt="">
+                        </div>
+
+                        <div class="user-box">
+                            <span>
+                                <h3>Stephen Follows</h3>
+                                <p>Film industry data researcher</p>
+                            </span>
+
+                        </div>
+
+                    </div>
+                    <div class="acount1">
+                        <img src="assets/images/“.png" alt="">
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Futurix is fantastic. The
+                            interface is simple, <br> the integration easy and the customer service has <br> been top
+                            notch.
+                            I'm really glad I chose Payhip and <br>
+                            will continue to do so in the future.</p>
+                        <div class="img-acoount1">
+                            <img src="assets/images/image (20).png" alt="">
+                        </div>
+
+                        <div class="user-box">
+                            <span>
+                                <h3>Cherie Tu</h3>
+                                <p>Vegan lifestyle advocate</p>
+                            </span>
+
+                        </div>
+                    </div>
+                    <div class="acount1">
+                        <img src="assets/images/“.png" alt="">
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Futurix is fantastic. The
+                            interface is simple, <br> the integration easy and the customer service has <br> been top
+                            notch.
+                            I'm really glad I chose Payhip and <br>
+                            will continue to do so in the future.</p>
+                        <div class="img-acoount1">
+                            <img src="assets/images/image (21).png" alt="">
+                        </div>
+
+                        <div class="user-box">
+                            <span>
+                                <h3>Alberto & Iosune</h3>
+                                <p>Vegan recipes bloggers</p>
+                            </span>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="access-container">
+            <img class="access-container-bg-img" src="./assets/images/image 222.png" alt="">
+            <div class="inner-container">
+                <div class="left">
+                    <h2>Join the <br>Community</h2>
+                    <p>Get Freebies, Discounts & AI Tips!</p>
+                    <ul>
+                        <li>Free Canva templates</li>
+                        <li>Exclusive AI Tips & Tricks</li>
+                        <li>Special Member- only Discounts</li>
+                    </ul>
+                    <form action="">
+                        <input type="text" placeholder="name">
+                        <input type="email" placeholder="email">
+                        <button class="submit-btn" type="button">Get free Access</button>
+                    </form>
+                </div>
+                <div class="right">
+                    <img src="./assets/images/image (24).png" alt="">
+                    <img src="./assets/images/image 3.png" class="risk-free-sticker" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="social-proof-heading container">
+            <h1> Social Proof / As Seen On <br><span>10,000+ Downloads Delivered</span></h1>
+            <p>Rated <span>★★★★★</span> by Digital Creators Worldwide</p>
+        </section>
+
+
+        <section class="companies-logos">
+            <div class="inner-logos">
+                <img src="assets/images/Group 11.png" alt="" width="83.43px " height="83.43px">
+                <img src="assets/images/image 5.png" alt="" width="156px " height="59px">
+                <img src="assets/images/image 7.png" alt="" width="229px " height="52px">
+                <img src="assets/images/image 6.png" alt="" width="184px " height="54px">
+                <img src="assets/images/image 8.png" alt="" width="248px " height="45px">
+                <img src="assets/images/image 9.png" alt="" width="227px " height="58px">
+            </div>
+        </section>
+
+
+        <section class="limited-time-container">
+            <div class="inner-limited-time">
+                <div class="limited-left">
+                    <h2>Limited-Time Offers</h2>
+                    <p>Don’t miss out on our exclusive limited-time offers! Take advantage of special discounts, newly
+                        launched courses,
+                        and seasonal bundles before they disappear. Whether you're looking for expert-led training,
+                        premium digital resources, or exclusive holiday deals,
+                        now is the perfect time to grab them. Act fast—these offers won’t last forever!</p>
+                    <img src="assets/images/Group 104.png" alt="" width="489px" height="110px">
+                </div>
+                <div class="limited-right">
+                    <img src="assets/images/template image.png" alt="" width="594px" height="446px">
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="blog-container">
+            <div class="inner-blog">
+                <div class="blog-left">
+                    <h1>Blog/Resource</h1>
+                </div>
+                <div class="blog-right">
+                    <p>Don’t miss out on our exclusive limited-time offers! Take advantage of special discounts, <br>
+                        newly launched courses, and seasonal bundles before they disappear.</p>
+                    <a href="#">More Blogs</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="engaging-card-container">
+            <div class="inner-card">
+                <div class="card-box">
+                    <img src="assets/images/Engaging Landing Page image.png" alt="" width="469.63px" height="311.05px">
+                    <h3>Engaging Landing Page</h3>
+                    <p>Your landing page is your digital storefront. <br> Make sure it’s designed.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div class="card-box">
+                    <img src="assets/images/Engaging Landing Page image.png" alt="" width="469.63px" height="311.05px">
+                    <h3>Engaging Landing Page</h3>
+                    <p>Your landing page is your digital storefront. <br> Make sure it’s designed.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div class="card-box">
+                    <img src="assets/images/Engaging Landing Page image.png" alt="" width="469.63px" height="311.05px">
+                    <h3>Engaging Landing Page</h3>
+                    <p>Your landing page is your digital storefront. <br> Make sure it’s designed.</p>
+                    <a href="#">Learn More</a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="footer-container">
+            <div class="inner-footer">
+                <img src="assets/images/DigiTrove footer image.png" alt="" width="230" height="55px">
+                <div class="footer-types">
+                    <div class="footer-links">
+                        <h3>Shop</h3>
+                        <ul>
+                            <li><a href="#">All Products</a></li>
+                            <li><a href="#">New Arrivals</a></li>
+                            <li><a href="#">Best Sellers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h3>Templates</h3>
+                        <ul>
+                            <li><a href="#">Social Media</a></li>
+                            <li><a href="#">Business & Marketing</a></li>
+                            <li><a href="#">Canva</a></li>
+                            <li><a href="#">PSD</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h3>Courses</h3>
+                        <ul>
+                            <li><a href="#">AI Basics</a></li>
+                            <li><a href="#">Design & Creativity</a></li>
+                            <li><a href="#">Digital Marketing</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h3>Digital Tools</h3>
+                        <ul>
+                            <li><a href="#">Spreadsheets</a></li>
+                            <li><a href="#">Accounting Templates</a></li>
+                            <li><a href="#">Project Management</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h3>Arabic Heritage</h3>
+                        <ul>
+                            <li><a href="#">Islamic Calligraphy</a></li>
+                            <li><a href="#">Greeting Cards</a></li>
+                            <li><a href="#">Traditional Art</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+                <div class="footer-icon">
+                    <img src="assets/images/footer-icon image.png" alt="" width="297px" height="40px">
+                </div>
+
+                <div class="footer-term-condition">
+                    <p>©2010-2025 All Rights Reserved. Futurix®</p>
+                    <ul>
+                        <li>Terms and conditions</li>
+                        <li>Privacy policy</li>
+                        <li>Privacy notice for California users</li>
+                    </ul>
+                </div>
+        </section>
+
+
+
+
+
+    </main>
+
+
+
+</body>
+
+</html>
